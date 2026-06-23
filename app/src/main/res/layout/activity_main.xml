@@ -34,7 +34,7 @@
             android:id="@+id/btnRecordTemplate"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Hold & Speak Wake Word"
+            android:text="Hold and Speak Wake Word"
             android:layout_marginBottom="24dp"/>
 
         <!-- Phase 2: Dynamic Neural Network -->
