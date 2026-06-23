@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#121212"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="24dp">
+
+        <ImageView
+            android:id="@+id/micIcon"
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:src="@android:drawable/ic_btn_speak_now"
+            android:layout_marginBottom="16dp"
+            android:contentDescription="Microphone Icon"/>
+
+        <!-- Phase 1: Wake Word -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Step 1: Wake Word Engine"
+            android:textColor="#0369a1"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp"/>
+
+        <Button
+            android:id="@+id/btnRecordTemplate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Hold & Speak Wake Word"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- Phase 2: Dynamic Neural Network -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Step 2: Add Custom Commands"
+            android:textColor="#d97706"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp"/>
+
+        <EditText
+            android:id="@+id/commandNameInput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Command Name (e.g., Light On)"
+            android:textColorHint="#888888"
+            android:textColor="#FFFFFF"
+            android:background="#333333"
+            android:padding="12dp"
+            android:layout_marginBottom="8dp"/>
+
+        <Button
+            android:id="@+id/btnRecordCommand"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Hold to Record this Command"
+            android:backgroundTint="#4338ca"
+            android:textColor="#FFFFFF"
+            android:layout_marginBottom="8dp"/>
+
+        <TextView
+            android:id="@+id/recordedDataStats"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Saved Commands: 0"
+            android:textColor="#AAAAAA"
+            android:textAlignment="center"
+            android:layout_marginBottom="24dp"/>
+
+        <Button
+            android:id="@+id/btnTrainNetwork"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Train Neural Network"
+            android:backgroundTint="#059669"
+            android:textColor="#FFFFFF"
+            android:layout_marginBottom="32dp"/>
+
+        <!-- Status display -->
+        <TextView
+            android:id="@+id/statusText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Ready for setup."
+            android:textSize="18sp"
+            android:textColor="#FFFFFF"
+            android:textAlignment="center"
+            android:layout_marginBottom="8dp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:id="@+id/predictionText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="..."
+            android:textSize="22sp"
+            android:textColor="#10b981"
+            android:textAlignment="center"
+            android:textStyle="bold"/>
+
+    </LinearLayout>
+</ScrollView>
